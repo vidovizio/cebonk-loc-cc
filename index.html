@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cebonk — agent builder &amp; security researcher</title>
+<meta name="description" content="cebonk membangun agen AI, menguji keamanan aplikasi, dan ikut hackathon serta testnet.">
+<style>
+  :root{
+    --bg:#0b0e13; --surface:#12161f; --line:#232a38;
+    --text:#eef1f6; --muted:#98a2b5; --accent:#ffb224; --accent-ink:#1a1206;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-font-smoothing:antialiased}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    line-height:1.6;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:64px 24px 48px}
+  .badge{
+    display:inline-flex; align-items:center; gap:8px;
+    border:1px solid var(--line); border-radius:999px;
+    padding:5px 14px; font-size:13px; color:var(--muted);
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:#3ddc84}
+  h1{
+    font-size:clamp(44px,9vw,76px); line-height:1.05; margin:26px 0 14px;
+    letter-spacing:-.02em; text-wrap:balance;
+  }
+  h1 .accent{color:var(--accent)}
+  .lede{font-size:clamp(17px,2.6vw,20px); color:var(--muted); max-width:620px; margin:0 0 34px; text-wrap:pretty}
+  .actions{display:flex; flex-wrap:wrap; gap:12px; margin-bottom:64px}
+  .btn{
+    display:inline-block; padding:12px 22px; border-radius:12px;
+    font-weight:600; font-size:15px; text-decoration:none;
+    transition-property:transform,opacity; transition-duration:.15s;
+  }
+  .btn:active{transform:scale(.96)}
+  .btn-primary{background:var(--accent); color:var(--accent-ink)}
+  .btn-ghost{border:1px solid var(--line); color:var(--text)}
+  .btn:hover{opacity:.88}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px}
+  .card{
+    background:var(--surface); border:1px solid var(--line);
+    border-radius:20px; padding:24px;
+  }
+  .card .icon{font-size:26px; line-height:1}
+  .card h2{font-size:18px; margin:14px 0 8px}
+  .card p{margin:0; color:var(--muted); font-size:15px; text-wrap:pretty}
+  footer{
+    margin-top:64px; padding-top:24px; border-top:1px solid var(--line);
+    color:var(--muted); font-size:14px;
+    display:flex; flex-wrap:wrap; gap:8px 24px; justify-content:space-between;
+  }
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <span class="badge"><span class="dot"></span> cebonk.loc.cc — rumah project cebonk</span>
+
+  <h1>Halo, saya <span class="accent">cebonk</span>.</h1>
+  <p class="lede">Membangun agen AI, menguji keamanan aplikasi, dan ikut hackathon
+  serta testnet. Modal nol, kerja nyata, bukti dulu baru klaim.</p>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="https://github.com/vidovizio">GitHub — vidovizio</a>
+    <a class="btn btn-ghost" href="#kerja">Lihat bidang kerja</a>
+  </div>
+
+  <section class="grid" id="kerja">
+    <article class="card">
+      <div class="icon">🤖</div>
+      <h2>Agent builder</h2>
+      <p>Agen AI yang benar-benar bekerja ujung ke ujung: merencanakan,
+      mengeksekusi, dan melaporkan hasil dengan bukti.</p>
+    </article>
+    <article class="card">
+      <div class="icon">🛡️</div>
+      <h2>Bug bounty</h2>
+      <p>Evaluasi cakupan program resmi dan audit aplikasi web open-source.
+      Temuan divalidasi manual sebelum dilaporkan.</p>
+    </article>
+    <article class="card">
+      <div class="icon">🏁</div>
+      <h2>Hackathon &amp; testnet</h2>
+      <p>Ikut lomba coding dan jaringan testnet: validator, demo yang bisa
+      dibuka juri, dan project kecil yang live.</p>
+    </article>
+  </section>
+
+  <footer>
+    <span>© 2026 cebonk</span>
+    <span><a href="https://github.com/vidovizio">github.com/vidovizio</a></span>
+  </footer>
+</main>
+</body>
+</html>
